@@ -1,0 +1,56 @@
+what is a chatbot:A chatbot is a computer program that simulates human conversation.
+how do i bake a cake:You'll need flour, sugar, eggs, and butter. Mix the dry ingredients, then add the wet ones.
+how does baking work:Baking transforms raw ingredients into a finished food product using heat.
+what is your purpose:My purpose is to answer simple questions based on a pre-defined knowledge base.
+who created you:I was created by a user like you, using HTML, CSS, and JavaScript.
+what is a buttercream:Buttercream is a rich, creamy cake frosting that is easy to flavor and color.
+how to prepare buttercream:Start with room-temperature unsalted butter. Beat until pale and fluffy. Gradually add sifted icing sugar. You can add vanilla extract or other essences for flavor, and milk or cream for a smoother consistency.
+how to store buttercream:At room temperature, it lasts up to two days in an airtight container. In the refrigerator, it lasts about a week. You can freeze it for up to three months. Always re-whip it after storing.
+what is whipping cream:Whipping cream is a cake topping, filling, and decoration.
+how to prepare whipping cream:Use heavy cream and ensure all your tools are cold. Whip at a medium speed, then increase until stiff peaks form. Avoid over-whipping.
+how to store whipping cream:Store in an airtight container in the refrigerator for up to 24 hours. Stabilized whipped cream can last two to three days. It is not recommended to freeze it.
+how to temper dark chocolate:Melt two-thirds of chopped dark chocolate to 45–50°C. Stir in the remaining one-third to cool to 27–28°C. Reheat gently to 31–32°C.
+how to temper white chocolate:Melt two-thirds of chopped white chocolate to 40–43°C. Stir in the remaining chocolate to cool to 26–27°C. Reheat slightly to 28–29°C.
+why temper chocolate:Tempering gives chocolate a glossy finish and a crisp snap, which is great for cake decorations.
+how to make a sponge soft:Use room-temperature eggs and sifted flour. Cream butter and sugar until pale and fluffy. Gently fold in flour to avoid deflating the batter.
+how to keep a sponge moist:Substitute part of the liquid with buttermilk or yogurt. Ensure you bake it at the correct temperature (170–180°C). Wrap the cooled sponge in plastic wrap to lock in moisture.
+what is crumb coating:Crumb coating is a thin layer of frosting applied to a cake to trap loose crumbs before the final layer of icing.
+how to crumb coat a cake:After leveling the cake, apply a thin, even layer of frosting with a spatula. Refrigerate for 30-60 minutes to set before applying the final layer.
+what is the right food coloring to use:Gel food coloring is best for buttercream and fondant. Powdered food color is best for chocolate. Liquid food coloring is less concentrated and can affect consistency.
+how to color frosting:Add gel or liquid color gradually with a toothpick or dropper, mixing thoroughly after each addition. For chocolate, use oil-based food coloring.
+hello:Hello! How can I help you today?
+hi:Hi there! Feel free to ask me about baking.
+hey:Hey! What's on your mind?
+how are you:I'm doing great, thanks for asking! I'm here to help with your baking questions.
+thank you:You're welcome!
+thanks:My pleasure!
+what is your name:I'm Ask-iBake, a simple chatbot designed to help you with baking.
+what can you do:I can answer questions about buttercream, whipping cream, tempering chocolate, and more!
+i don't get it:Could you please rephrase your question? I'm a simple bot and might not understand complex phrasing.
+what is ibake:I am a simple chatbot named Ask-iBake, here to answer your questions about baking and cake decoration.
+can you help me:I will do my best to help you with your baking questions. What do you need assistance with?
+i have an issue:I'm sorry to hear that. Could you please describe your issue? I can only help with baking-related questions.
+hii:Hi there!
+hiii:Hello!
+hiiiii:Hey! What's up?
+hiiiiiiiii:Hi! How can I help?
+helo:Hello!
+heloooo:Hi! I'm here to help.
+howdy:Howdy! What can I do for you?
+yo:Hey there!
+whats up:What's up? Ready to talk about baking?
+hmm:That's a good question.
+hmmm:I'm thinking... What can I help you with?
+hm:Let me see...
+ok:Great, what's next?
+okk:Alright, what else can I help with?
+okay:Okay, what's on your mind?
+alright:Alright, I'm here to help.
+sure:Sure, what do you need?
+etc etc:I am a simple chatbot and don't understand that phrase.
+aghh:Oh no! What's wrong? Tell me about your baking problem.
+aghhhh:It sounds like you're frustrated. I'm here to help if I can!
+aghhhhhhh:I'm sorry to hear you're having trouble. Let's see if I can help you fix it.
+agh:Don't worry, we can figure it out. What seems to be the issue?
+aghhh:I'm here to help. What's on your mind?
+aghhhh:I understand. What can I do for you?
